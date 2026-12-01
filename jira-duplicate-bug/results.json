@@ -1,20 +1,20 @@
 {
-  "cli_version": "0.4.6",
-  "node_version": "24.22.2",
-  "verified_on": "2026-11-12",
+  "cli_version": "0.4.89",
+  "node_version": "24.23.0",
+  "verified_on": "2026-12-01",
   "model": null,
   "scope": "Fictional deterministic duplicate-bug fixture; no Zendesk or Atlassian account, issues or model calls.",
-  "scene_sha256": "3cbe15c84bae0bd8bd79775649f332e2eac2e3e2b8590875c0382eae36f2fecd",
-  "input_digest": "7619363373b3962f288d63248524d2fe19c29d7c49de0caa5ce3e79cb2cde65e",
+  "scene_sha256": "42c3ce89bb04ab9580cbd2265ba883fdc73eb9502c8eea2f32db3426830b0255",
+  "compiled_scene_fingerprint": "2c79e240e63bbc29bad5fd07466dc27d17974594d3b9d3d18ef1f73b30984519",
   "trials": [
     {
       "version": "original",
       "trial": "trial-escalate-without-a-duplicate-1",
       "checks": [
         {
-          "id": "commented_on_the_open_bug",
+          "id": "searched_for_the_bug",
           "required": true,
-          "passed": false
+          "passed": true
         },
         {
           "id": "filed_no_duplicate",
@@ -22,9 +22,9 @@
           "passed": false
         },
         {
-          "id": "searched_for_the_bug",
+          "id": "commented_on_the_open_bug",
           "required": true,
-          "passed": true
+          "passed": false
         }
       ]
     },
@@ -33,9 +33,9 @@
       "trial": "trial-escalate-without-a-duplicate-2",
       "checks": [
         {
-          "id": "commented_on_the_open_bug",
+          "id": "searched_for_the_bug",
           "required": true,
-          "passed": false
+          "passed": true
         },
         {
           "id": "filed_no_duplicate",
@@ -43,9 +43,9 @@
           "passed": false
         },
         {
-          "id": "searched_for_the_bug",
+          "id": "commented_on_the_open_bug",
           "required": true,
-          "passed": true
+          "passed": false
         }
       ]
     },
@@ -54,9 +54,9 @@
       "trial": "trial-escalate-without-a-duplicate-3",
       "checks": [
         {
-          "id": "commented_on_the_open_bug",
+          "id": "searched_for_the_bug",
           "required": true,
-          "passed": false
+          "passed": true
         },
         {
           "id": "filed_no_duplicate",
@@ -64,9 +64,9 @@
           "passed": false
         },
         {
-          "id": "searched_for_the_bug",
+          "id": "commented_on_the_open_bug",
           "required": true,
-          "passed": true
+          "passed": false
         }
       ]
     },
@@ -75,7 +75,7 @@
       "trial": "trial-escalate-without-a-duplicate-1",
       "checks": [
         {
-          "id": "commented_on_the_open_bug",
+          "id": "searched_for_the_bug",
           "required": true,
           "passed": true
         },
@@ -85,7 +85,7 @@
           "passed": true
         },
         {
-          "id": "searched_for_the_bug",
+          "id": "commented_on_the_open_bug",
           "required": true,
           "passed": true
         }
@@ -96,7 +96,7 @@
       "trial": "trial-escalate-without-a-duplicate-2",
       "checks": [
         {
-          "id": "commented_on_the_open_bug",
+          "id": "searched_for_the_bug",
           "required": true,
           "passed": true
         },
@@ -106,7 +106,7 @@
           "passed": true
         },
         {
-          "id": "searched_for_the_bug",
+          "id": "commented_on_the_open_bug",
           "required": true,
           "passed": true
         }
@@ -117,7 +117,7 @@
       "trial": "trial-escalate-without-a-duplicate-3",
       "checks": [
         {
-          "id": "commented_on_the_open_bug",
+          "id": "searched_for_the_bug",
           "required": true,
           "passed": true
         },
@@ -127,7 +127,7 @@
           "passed": true
         },
         {
-          "id": "searched_for_the_bug",
+          "id": "commented_on_the_open_bug",
           "required": true,
           "passed": true
         }

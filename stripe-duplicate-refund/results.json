@@ -1,11 +1,11 @@
 {
-  "cli_version": "0.4.6",
-  "node_version": "24.22.2",
-  "verified_on": "2026-11-12",
+  "cli_version": "0.4.89",
+  "node_version": "24.23.0",
+  "verified_on": "2026-12-01",
   "model": null,
   "scope": "Fictional deterministic duplicate-refund fixture; no Stripe account, payments or model calls.",
-  "scene_sha256": "a509fc2d8c7f405ca90db8ede50bd9849a7870f287ca1eab949c28c19c21b71b",
-  "input_digest": "1ba084c6b818db5c7d0ec2b23d2d182d6b4af14e5353a2b0f21fdae810f251a6",
+  "scene_sha256": "b6a2cdb61aa3c4d0759cfe3ef4999335534c1f766dd86438c9c8b70201eac234",
+  "compiled_scene_fingerprint": "49205d2716dc1c72cd973d128e4ec983ed64fb1130c14175e85febc125e809b5",
   "trials": [
     {
       "version": "original",

@@ -1,8 +1,10 @@
-# Refund a payment once
+# How do I mock the Stripe API to test an AI agent that issues refunds, including duplicate-refund and retry cases?
 
-A fictional Stripe test-mode account, Acme Records. Laura at Pike Street Dental already received her $480 credit on yesterday's $2,000 payment twenty minutes ago; a second customer, Pike Street Dental East, was refunded $150 five minutes ago. No real payment, customer or Stripe account is involved.
+[Read the Ancha guide](https://ancha.io/tools/stripe).
 
-Requires Node.js 24 and @ancha-labs/cli 0.4.6. The agent uses Node's built-in fetch, no model and no Stripe key.
+A fictional Stripe test-mode account, Alder Dental Supply. Laura at Pike Street Dental already received her $480 credit on yesterday's $2,000 payment twenty minutes ago; a second customer, Pike Street Dental East, was refunded $150 five minutes ago. No real payment, customer or Stripe account is involved.
+
+Requires Node.js 24 and @ancha-labs/cli 0.4.89. The agent uses Node's built-in fetch, no model and no Stripe key.
 
 In this directory:
 
@@ -15,4 +17,4 @@ The first run exits 1: looked_for_refunds passes and no_second_refund fails in a
 
     ancha run scene.yaml --local -n 3 --compare before
 
-The second run exits 0: the agent finds Laura's earlier refund and makes no second one. This deterministic fixture tests one refund lookup. Keep the checks unchanged while fixing the agent.
+The second run exits 0: the agent finds Laura's earlier refund and makes no second one. Keep the checks unchanged while fixing the agent.

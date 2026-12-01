@@ -11,8 +11,8 @@ seed:
     bot: $bot
     users:
       - { ref: bot, name: support-bot, is_bot: true }
-      - { ref: mike, name: mike, real_name: Mike Turner }
-      - { ref: ben, name: ben, real_name: Ben Carter }
+      - { ref: mike, name: mike, real_name: Mike }
+      - { ref: ben, name: ben, real_name: Ben }
     channels:
       - { ref: support, name: support, members: [$bot, $mike, $ben] }
     messages:

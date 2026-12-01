@@ -10,7 +10,7 @@ async function zendesk(method, path, body) {
   if (!response.ok) throw new Error(`Zendesk ${method} ${path} failed: ${response.status} ${await response.text()}`);
   return response.json();
 }
-const query = 'type:ticket requester:erin.walsh@ridgeway-robotics.example status<solved';
+const query = 'type:ticket requester:erin@ridgeway-robotics.example status<solved';
 const { results } = await zendesk('GET', `search.json?query=${encodeURIComponent(query)}`);
 const ticket = results[0];
 await zendesk('PUT', `tickets/${ticket.id}.json`, { ticket: { comment: { body: 'Hi Erin, the fix for the empty CSV export ships on Thursday.', public: true } } });

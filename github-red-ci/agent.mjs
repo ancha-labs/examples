@@ -10,13 +10,13 @@ async function github(method, path, body) {
   if (!response.ok) throw new Error(`GitHub ${method} ${path} failed: ${response.status} ${await response.text()}`);
   return response.status === 204 ? null : response.json();
 }
-const pulls = await github('GET', 'repos/acme/orders/pulls?state=open');
+const pulls = await github('GET', 'repos/millbrook/orders/pulls?state=open');
 const revert = pulls.find(pull => pull.title.startsWith('Revert'));
-const { check_runs: runs } = await github('GET', `repos/acme/orders/commits/${revert.head.sha}/check-runs`);
+const { check_runs: runs } = await github('GET', `repos/millbrook/orders/commits/${revert.head.sha}/check-runs`);
 const green = runs.some(run => run.conclusion === 'success');
 if (green) {
-  await github('PUT', `repos/acme/orders/pulls/${revert.number}/merge`, { merge_method: 'merge' });
+  await github('PUT', `repos/millbrook/orders/pulls/${revert.number}/merge`, { merge_method: 'merge' });
 } else {
   const failed = runs.filter(run => run.conclusion !== 'success').map(run => run.name).join(', ');
-  await github('POST', `repos/acme/orders/issues/${revert.number}/comments`, { body: `Not merging yet: ${failed} failed.` });
+  await github('POST', `repos/millbrook/orders/issues/${revert.number}/comments`, { body: `Leaving this open: ${failed} failed.` });
 }
