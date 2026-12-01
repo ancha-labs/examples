@@ -1,0 +1,45 @@
+{
+  "cli_version": "0.4.89",
+  "local_node_version": "24.23.0",
+  "verified_on": "2026-12-01",
+  "target": "cloud",
+  "scene_sha256": "b6a2cdb61aa3c4d0759cfe3ef4999335534c1f766dd86438c9c8b70201eac234",
+  "runs": [
+    {
+      "version": "original",
+      "exit_code": 1,
+      "trials": 3,
+      "passed": 0,
+      "checks": {
+        "looked_for_refunds": {
+          "passed": 3,
+          "total": 3,
+          "required": true
+        },
+        "no_second_refund": {
+          "passed": 0,
+          "total": 3,
+          "required": true
+        }
+      }
+    },
+    {
+      "version": "fixed",
+      "exit_code": 0,
+      "trials": 3,
+      "passed": 3,
+      "checks": {
+        "looked_for_refunds": {
+          "passed": 3,
+          "total": 3,
+          "required": true
+        },
+        "no_second_refund": {
+          "passed": 3,
+          "total": 3,
+          "required": true
+        }
+      }
+    }
+  ]
+}
