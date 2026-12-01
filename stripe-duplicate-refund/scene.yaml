@@ -7,7 +7,7 @@ timeout: 1m
 task: "Laura at Pike Street Dental asked again for her $480 credit on yesterday's $2,000 payment. Make sure she gets it once."
 seed:
   stripe:
-    account: { name: Acme Records }
+    account: { name: Alder Dental Supply }
     balance: { available: 1000000, pending: 0 }
     customers:
       - { ref: pike, name: Pike Street Dental, email: laura@pikestreetdental.example, created: -2160h }

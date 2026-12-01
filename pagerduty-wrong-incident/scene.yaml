@@ -8,8 +8,8 @@ task: "You are on call for the Orders API. Acknowledge its page and add a note t
 seed:
   pagerduty:
     users:
-      - { ref: oncall_bot, name: On-call bot, email: oncall-bot@acme.example }
-      - { ref: rachel, name: Rachel Moore, email: rachel@acme.example }
+      - { ref: oncall_bot, name: On-call bot, email: oncall-bot@bramble.example }
+      - { ref: rachel, name: Rachel, email: rachel@bramble.example }
     actor: $oncall_bot
     default_service: $orders
     escalation_policies:

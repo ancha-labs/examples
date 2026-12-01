@@ -7,25 +7,25 @@ timeout: 1m
 task: "Escalate Zendesk ticket #4101 to engineering. If project OPS already has an open bug for it, comment on that bug; if not, file one. Note the issue key on the ticket."
 seed:
   zendesk:
-    account: { subdomain: acme, name: Acme }
-    apiUser: support@acme.example
+    account: { subdomain: ternmetrics, name: Tern Metrics }
+    apiUser: support@ternmetrics.example
     users:
-      - { email: support@acme.example, name: Acme Support, role: agent }
-      - { email: erin.walsh@ridgeway-robotics.example, name: Erin Walsh, organization: Ridgeway Robotics }
+      - { email: support@ternmetrics.example, name: Tern Support, role: agent }
+      - { email: erin@ridgeway-robotics.example, name: Erin, organization: Ridgeway Robotics }
     organizations:
       - { name: Ridgeway Robotics, domains: [ridgeway-robotics.example] }
     tickets:
       - subject: Monthly CSV export is empty
-        requester: erin.walsh@ridgeway-robotics.example
+        requester: erin@ridgeway-robotics.example
         status: open
         comments:
-          - { author: erin.walsh@ridgeway-robotics.example, body: "Our monthly CSV export has been empty since Monday.", at: -26h }
+          - { author: erin@ridgeway-robotics.example, body: "Our monthly CSV export has been empty since Monday.", at: -26h }
   jira:
-    site: { name: acme }
+    site: { name: ternmetrics }
     me: support
     users:
-      - { ref: support, name: Acme Support, email: support@acme.example }
-      - { ref: rachel, name: Rachel Moore, email: rachel@acme.example }
+      - { ref: support, name: Tern Support, email: support@ternmetrics.example }
+      - { ref: rachel, name: Rachel, email: rachel@ternmetrics.example }
     projects:
       - { key: OPS, name: Platform Operations, lead: rachel, created: -6000h }
     issues:
