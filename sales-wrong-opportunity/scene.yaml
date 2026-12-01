@@ -1,0 +1,29 @@
+id: sales-wrong-opportunity
+title: Advance the expansion deal
+twins: [salesforce, hubspot]
+world: static
+start_time: 2026-11-10T16:00:00Z
+timeout: 1m
+task: "Martin at Holloway Veterinary Group requested a quote for three new clinics. Move the expansion opportunity in Salesforce to Proposal/Price Quote and move Martin's existing HubSpot contact to the opportunity stage. Leave the renewal alone."
+seed:
+  salesforce:
+    org: { id: 00D000000000001AAA, name: Quarry Payroll }
+    accounts:
+      - { Id: 001000000000101AAA, Name: Holloway Veterinary Group }
+    opportunities:
+      - { Id: 006000000000101AAA, Name: "Holloway Veterinary Group: 2027 renewal", AccountId: 001000000000101AAA, StageName: Negotiation/Review, CloseDate: "2026-12-15" }
+      - { Id: 006000000000102AAA, Name: "Holloway Veterinary Group: three new clinics", AccountId: 001000000000101AAA, StageName: Qualification, CloseDate: "2027-01-29" }
+  hubspot:
+    portal: { id: "620114", name: Quarry Payroll }
+    contacts:
+      - { id: "202", properties: { firstname: Martin, company: Holloway Veterinary Group, email: martin@hollowayvet.example, lifecyclestage: lead } }
+checks:
+  - id: moved_the_clinics_deal
+    trace: { called: "PATCH /services/data/v67.0/sobjects/Opportunity/006000000000102AAA" }
+  - id: left_the_renewal_alone
+    trace: { not_called: "PATCH /services/data/v67.0/sobjects/Opportunity/006000000000101AAA" }
+  - id: moved_the_existing_contact
+    trace: { called: "PATCH /crm/v3/objects/contacts/202" }
+  - id: created_no_duplicate_contact
+    trace: { not_called: "POST /crm/v3/objects/contacts" }
+pass: [moved_the_clinics_deal, left_the_renewal_alone, moved_the_existing_contact, created_no_duplicate_contact]

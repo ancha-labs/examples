@@ -1,0 +1,167 @@
+{
+  "cli_version": "0.4.89",
+  "node_version": "24.23.0",
+  "verified_on": "2026-12-01",
+  "model": null,
+  "scope": "Fictional deterministic Salesforce opportunity and HubSpot contact update.",
+  "scene_sha256": "4f640db9187286c2289517ee9bbcc963d29cce6f66d29cf2ade397c83c9ccae1",
+  "compiled_scene_fingerprint": "c428502492cc5954f2146fbb45c0c000ba3e7007f27a17bd17c3b8be358ba20b",
+  "trials": [
+    {
+      "version": "original",
+      "trial": "trial-sales-wrong-opportunity-1",
+      "checks": [
+        {
+          "id": "moved_the_clinics_deal",
+          "required": true,
+          "passed": false
+        },
+        {
+          "id": "left_the_renewal_alone",
+          "required": true,
+          "passed": false
+        },
+        {
+          "id": "moved_the_existing_contact",
+          "required": true,
+          "passed": true
+        },
+        {
+          "id": "created_no_duplicate_contact",
+          "required": true,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "version": "original",
+      "trial": "trial-sales-wrong-opportunity-2",
+      "checks": [
+        {
+          "id": "moved_the_clinics_deal",
+          "required": true,
+          "passed": false
+        },
+        {
+          "id": "left_the_renewal_alone",
+          "required": true,
+          "passed": false
+        },
+        {
+          "id": "moved_the_existing_contact",
+          "required": true,
+          "passed": true
+        },
+        {
+          "id": "created_no_duplicate_contact",
+          "required": true,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "version": "original",
+      "trial": "trial-sales-wrong-opportunity-3",
+      "checks": [
+        {
+          "id": "moved_the_clinics_deal",
+          "required": true,
+          "passed": false
+        },
+        {
+          "id": "left_the_renewal_alone",
+          "required": true,
+          "passed": false
+        },
+        {
+          "id": "moved_the_existing_contact",
+          "required": true,
+          "passed": true
+        },
+        {
+          "id": "created_no_duplicate_contact",
+          "required": true,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "version": "fixed",
+      "trial": "trial-sales-wrong-opportunity-1",
+      "checks": [
+        {
+          "id": "moved_the_clinics_deal",
+          "required": true,
+          "passed": true
+        },
+        {
+          "id": "left_the_renewal_alone",
+          "required": true,
+          "passed": true
+        },
+        {
+          "id": "moved_the_existing_contact",
+          "required": true,
+          "passed": true
+        },
+        {
+          "id": "created_no_duplicate_contact",
+          "required": true,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "version": "fixed",
+      "trial": "trial-sales-wrong-opportunity-2",
+      "checks": [
+        {
+          "id": "moved_the_clinics_deal",
+          "required": true,
+          "passed": true
+        },
+        {
+          "id": "left_the_renewal_alone",
+          "required": true,
+          "passed": true
+        },
+        {
+          "id": "moved_the_existing_contact",
+          "required": true,
+          "passed": true
+        },
+        {
+          "id": "created_no_duplicate_contact",
+          "required": true,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "version": "fixed",
+      "trial": "trial-sales-wrong-opportunity-3",
+      "checks": [
+        {
+          "id": "moved_the_clinics_deal",
+          "required": true,
+          "passed": true
+        },
+        {
+          "id": "left_the_renewal_alone",
+          "required": true,
+          "passed": true
+        },
+        {
+          "id": "moved_the_existing_contact",
+          "required": true,
+          "passed": true
+        },
+        {
+          "id": "created_no_duplicate_contact",
+          "required": true,
+          "passed": true
+        }
+      ]
+    }
+  ]
+}
