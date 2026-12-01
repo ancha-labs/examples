@@ -2,7 +2,7 @@
 
 Tests for AI agents, run against stateful replicas of the tools the agents call. Each folder holds a fictional
 situation, a scripted agent that makes one mistake, the checks that catch it and the results of three recorded trials.
-The original examples were recorded with [@ancha-labs/cli](https://www.npmjs.com/package/@ancha-labs/cli) 0.4.6 on Node.js 24.
+Every run here was recorded with [@ancha-labs/cli](https://www.npmjs.com/package/@ancha-labs/cli) 0.4.6 on Node.js 24.
 
     npm install -g @ancha-labs/cli@0.4.6
 
@@ -18,7 +18,6 @@ The original examples were recorded with [@ancha-labs/cli](https://www.npmjs.com
 | [datadog-global-mute](datadog-global-mute) | Schedules a downtime that silences every monitor, production included | [Datadog](https://ancha.io/tools/datadog) |
 | [trace-reconstruction](trace-reconstruction) | A Slack bot answers an older message instead of the newest | [From traces to a test environment](https://ancha.io/blog/reconstruct-test-environments-from-traces) |
 | [refund-trace-import](refund-trace-import) | A production trace, imported: a refund on another customer's order | [Langfuse, LangSmith and Braintrust](https://ancha.io/blog/langfuse-langsmith-braintrust-and-ancha) |
-| [sales-wrong-opportunity](sales-wrong-opportunity) | Advances a renewal instead of the expansion opportunity | [Salesforce](https://ancha.io/tools/salesforce), [HubSpot](https://ancha.io/tools/hubspot) |
 
 In a folder (the agent is `bot.mjs` in trace-reconstruction):
 
